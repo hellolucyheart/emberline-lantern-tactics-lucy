@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline — five lantern wardens, three drowned maps</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1220; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 24px 70px rgba(0,0,0,.55); background: #101a2c; }
+  #hint { color: #9db4d4; text-align: center; font-size: 14px; padding: 8px 4px 2px; }
+  #hint b { color: #ffd98a; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="emberline" width="1280" height="720"
+    aria-label="Emberline, a turn-based tactics game: move five lantern wardens on a grid, read the damage forecast, and rout the Hollow Tide across three maps"></canvas>
+  <div id="hint"><b>Click</b> a blue tile to move, then a foe in red brackets — read the forecast before you strike
+    &nbsp;·&nbsp; <b>Space</b> wait &nbsp;·&nbsp; <b>Esc</b> back &nbsp;·&nbsp; <b>D</b> danger zone
+    &nbsp;·&nbsp; <b>M</b> mute</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
